@@ -1,0 +1,2 @@
+# Optional CPU inference. NeuDecide supports Python 3.10–3.13.
+neudecide==0.1.0

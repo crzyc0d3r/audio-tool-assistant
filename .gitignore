@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+models/
+*.wav
+*.onnx
+*.log
+data/
+dist/
+.pytest_cache/

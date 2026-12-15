@@ -1,0 +1,12 @@
+[
+  {"name":"open_editor","description":"Open a code editor for a workspace.","parameters":{"type":"object","properties":{"workspace":{"type":"string","enum":["current","notes","demo"]}},"required":["workspace"],"additionalProperties":false}},
+  {"name":"git_status","description":"Show the current workspace Git status.","parameters":{"type":"object","properties":{},"additionalProperties":false}},
+  {"name":"play_music","description":"Play one music playlist.","parameters":{"type":"object","properties":{"playlist":{"type":"string","enum":["focus","jazz","classical"]}},"required":["playlist"],"additionalProperties":false}},
+  {"name":"pause_music","description":"Pause music playback.","parameters":{"type":"object","properties":{},"additionalProperties":false}},
+  {"name":"search_web","description":"Search the web for a topic.","parameters":{"type":"object","properties":{"query":{"type":"string"}},"required":["query"],"additionalProperties":false}},
+  {"name":"set_theme","description":"Switch the desktop color theme.","parameters":{"type":"object","properties":{"theme":{"type":"string","enum":["dark","light"]}},"required":["theme"],"additionalProperties":false}},
+  {"name":"set_volume","description":"Set playback volume from zero to one hundred.","parameters":{"type":"object","properties":{"percent":{"type":"integer","minimum":0,"maximum":100}},"required":["percent"],"additionalProperties":false}},
+  {"name":"set_timer","description":"Start a timer for one to sixty minutes.","parameters":{"type":"object","properties":{"minutes":{"type":"integer","minimum":1,"maximum":60}},"required":["minutes"],"additionalProperties":false}},
+  {"name":"open_notes","description":"Open the notes application.","parameters":{"type":"object","properties":{},"additionalProperties":false}},
+  {"name":"no_action","description":"Do nothing when speech asks for no supported action or is unclear.","parameters":{"type":"object","properties":{},"additionalProperties":false}}
+]
