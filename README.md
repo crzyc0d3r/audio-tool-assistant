@@ -11,15 +11,7 @@ are descriptions for the reader; there is no speech recognition or inference
 in this mode. The optional model mode passes a recorded WAV directly into
 NeuDecide, without a transcript stage.
 
-```mermaid
-flowchart LR
-  A[PCM WAV] --> B[Local NeuDecide ONNX model]
-  T[Ten JSON tool definitions] --> B
-  B --> C[Validate call names and arguments]
-  F[Explicit canned fixture] --> C
-  C --> D[Dry-run dispatcher]
-  D --> E[Browser inspection]
-```
+![A local audio model or explicit fixture produces calls that must pass schema checks before a dry run.](docs/architecture.svg)
 
 ## Run
 

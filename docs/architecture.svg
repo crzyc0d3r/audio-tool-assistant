@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="648" viewBox="0 0 960 648" role="img" aria-labelledby="title description">
+  <title id="title">A local audio model or explicit fixture produces calls that must pass schema checks before a dry run.</title>
+  <desc id="description">Validate the PCM WAV input and load the ten tool schemas. The local ONNX model proposes calls, or an explicitly chosen fixture supplies them. Check each name and argument before showing the dry-run result in the browser.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="wave" class="glyph"><path d="M4 21v6m7-15v24m7-32v40m7-28v16m7-23v30m7-23v16m6-11v6" stroke-width="4"/></g>
+    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
+    <g id="chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
+    <g id="eye" class="glyph"><path d="M2 24Q24-8 46 24 24 56 2 24Z"/><circle cx="24" cy="24" r="8"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="646" rx="24"/>
+  <g class="green"><path d="M268 115V124q0 10 10 10H470q10 0 10 10V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M692 115V124q0 10 -10 10H490q-10 0 -10 10V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 247V281" class="line"/><path d="M474 277h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 379V413" class="line"/><path d="M474 409h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 511V545" class="line"/><path d="M474 541h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><rect class="box" x="72" y="26" width="392" height="88" rx="16"/><circle class="well" cx="118" cy="70" r="27"/><use xlink:href="#wave" transform="translate(101 53) scale(0.71)"/><text x="299" y="66" class="title" font-size="23" >PCM WAV input</text><text x="299" y="92" class="body" font-size="19" >Validate the audio format.</text></g>
+  <g class="blue"><rect class="box" x="496" y="26" width="392" height="88" rx="16"/><circle class="well" cx="542" cy="70" r="27"/><use xlink:href="#list" transform="translate(525 53) scale(0.71)"/><text x="723" y="66" class="title" font-size="23" >Tool definitions</text><text x="723" y="92" class="body" font-size="19" >Load ten JSON schemas.</text></g>
+  <g class="green"><rect class="box" x="128" y="158" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="202" r="27"/><use xlink:href="#chip" transform="translate(157 185) scale(0.71)"/><text x="511" y="198" class="title" font-size="23" >Run NeuDecide locally</text><text x="511" y="224" class="body" font-size="19" >Use the ONNX model to propose tool calls.</text></g>
+  <g class="violet"><rect class="box" x="95" y="290" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="334" r="27"/><use xlink:href="#shield" transform="translate(124 317) scale(0.71)"/><text x="511" y="330" class="title" font-size="23" >Validate call names and arguments</text><text x="511" y="356" class="body" font-size="19" >An explicitly selected fixture can supply the calls instead of the model.</text></g>
+  <g class="blue"><rect class="box" x="128" y="422" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="466" r="27"/><use xlink:href="#play" transform="translate(157 449) scale(0.71)"/><text x="511" y="462" class="title" font-size="23" >Dispatch a dry run</text><text x="511" y="488" class="body" font-size="19" >Show what each accepted call would do.</text></g>
+  <g class="ink"><rect class="box" x="162" y="554" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="588" r="27"/><use xlink:href="#eye" transform="translate(191 571) scale(0.71)"/><text x="511" y="596" class="main" font-size="25" >Inspect the results in the browser</text></g>
+</svg>
